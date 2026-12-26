@@ -25,47 +25,6 @@ Outside of projects, I enjoy tinkering with Linux and figuring out how systems w
 - **Contributing** to open source
 - **Next up:** HTTP and APIs in depth, GitHub Actions and cloud deployment
 
-## Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Delivery Delay Predictor](https://github.com/justsaline/olist-delay-predictor)
-End-to-end ML pipeline that predicts late e-commerce deliveries, from a PostgreSQL database through to an API and dashboard.
-
-`PostgreSQL` `pandas` `XGBoost` `FastAPI` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### [Student Performance Analytics](https://github.com/justsaline/automated-student-performance-analytics)
-Dashboard that cleans and ranks academic data, with multi-sheet Excel uploads and configurable thresholds.
-
-`Streamlit` `pandas` `Plotly`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Loan Default Risk](https://github.com/justsaline/loan-default-risk)
-Credit default prediction on the UCI German Credit dataset, focused on avoiding data leakage and weighing business cost.
-
-`Python` `Jupyter` `Machine Learning`
-
-</td>
-<td width="50%" valign="top">
-
-### [Retail MIS](https://github.com/justsaline/retail-mis-analysis)
-Formula-driven report that reconciles daily sales and returns from simulated transaction data for management review.
-
-`Excel` `Reporting`
-
-</td>
-</tr>
-</table>
-
 ## Toolbox
 
 <div align="center">
