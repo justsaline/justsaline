@@ -5,7 +5,7 @@
 ### I build data-backed apps, from database to dashboard.
 **BCA graduate · Karnataka, India · Open to software developer roles**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](www.linkedin.com/in/justmdarmaan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/justmdarmaan)
 [![Email](https://img.shields.io/badge/Email-Hire_me-fb7185?style=for-the-badge)](mailto:justmdarmaan@gmail.com)
 
 </div>
